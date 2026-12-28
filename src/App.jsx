@@ -14,7 +14,7 @@ const axios = require("axios");
 const instance = axios.create({
   baseURL: "https://newsapi.org/v2",
   timeout: 1000,
-  headers: { "X-Api-Key": "4e0353c6745b4a54b37392c40b5cb661" },
+  headers: { "X-Api-Key": process.env.REACT_APP_NEWS_API_KEY },
 });
 
 const App = () => {
